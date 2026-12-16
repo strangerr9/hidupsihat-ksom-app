@@ -1,5 +1,8 @@
 # HidupSihat KSOM Recommender (STINK3014 A2, Task 5)
 
+**Live app:** https://hidupsihat-ksom-app-y6gsbauarsbe9vshjwdkca.streamlit.app/  
+**Source:** https://github.com/strangerr9/hidupsihat-ksom-app
+
 Streamlit web app. Enter a customer's 8 lifestyle values -> the trained Kohonen SOM finds the
 best-matching neuron -> customer group -> recommended programme(s) + personal notes.
 
